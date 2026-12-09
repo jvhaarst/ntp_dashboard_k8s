@@ -137,7 +137,7 @@ poolExporter:
     tag: "3.15-alpine"
     # Pinned by digest too: upstream rebuilds this tag in place, so the tag
     # alone cannot tell Renovate that a new image exists.
-    digest: "sha256:054632d15e82d6f4a4e032f48dae000b34c13c813c2b21aae99ec9238301b709"
+    digest: "sha256:bbd1ee7fbacaa4773bb3043ab007801c98685f4b0098083e75e85b5a155e49cb"
     pullPolicy: IfNotPresent
   port: 9126
   # Public addresses of this server exactly as registered in the pool. Left
@@ -177,7 +177,7 @@ clientsExporter:
     tag: "3.15-alpine"
     # Pinned by digest too: upstream rebuilds this tag in place, so the tag
     # alone cannot tell Renovate that a new image exists.
-    digest: "sha256:054632d15e82d6f4a4e032f48dae000b34c13c813c2b21aae99ec9238301b709"
+    digest: "sha256:bbd1ee7fbacaa4773bb3043ab007801c98685f4b0098083e75e85b5a155e49cb"
     pullPolicy: IfNotPresent
   # Supplies chronyc, which the python image does not have. Alpine based and
   # multi-arch. The publisher tags only `latest`, so it is pinned by digest.
