@@ -97,7 +97,7 @@ gpsdExporter:
   enabled: true
   image:
     repository: ghcr.io/brendanbank/gpsd-prometheus-exporter
-    tag: "1.1.24"
+    tag: "1.1.25"
     pullPolicy: IfNotPresent
   port: 9015
   gpsdHost: localhost
